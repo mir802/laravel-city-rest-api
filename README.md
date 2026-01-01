@@ -5,8 +5,7 @@ A simple Laravel REST API demonstrating CRUD operations using an in-memory array
 ## Features
 - RESTful CRUD for City resource
 - No database required
-- Ideal for learning and teaching REST APIs
-- Laravel 10 / 11 compatible
+- Laravel 12 compatible
 
 ## Endpoints
 
